@@ -1,0 +1,39 @@
+Objeto: Smartphone
+Características: Tamanho da tela, armazenamento, resolução das câmeras, tamanho da bateria, processador, memória RAM.
+Ações: Ligar, tirar foto, escutar música, jogar, scrollar, mandar mensagens.
+
+Objeto: Jogador de futebol
+Características: Caneleira, meião, chuteira, tem posição definida, uniforme.
+Ações: Correr, chutar, dar carrinho, driblar.
+
+Objeto: Videogame
+Características: Tem controle, executa mídia digital ou física, se conecta via HDMI, tem fonte de energia, tem exclusivos.
+Ações: ligar, desligar, executar o jogo, pausar, retomar, salvar progresso.
+
+Objeto: Policial
+Características: Farda, algema, armas, distintivo, patente.
+Ações: investigar, prender, interrogar, atirar, forjar flagrante.
+
+Objeto: Casa
+Características: área, número de quartos, número de banheiros, endereço.
+Ações: abrir/trancar porta, acender luz, abrir/fechar janela.
+
+Objeto: Fone de ouvido
+Características: cor, tipo, autonomia, conexão.
+Ações: Parear, reproduzir música, atender/realizar chamadas.
+
+Objeto: Bar
+Características: cadeiras, mesas, garçons, copos, comidas, bebidas.
+Ações: servir bebidas, cozinhas comidas, emitir conta.
+
+Objeto: Professor
+Características: quadro, caneta, caderno, matéria lecionada, turma.
+Ações: ensinar, corrigir provas, explicar, avaliar, chamar atenção.
+
+Objeto: Computador
+Características: monitor, teclado, mouse, processador, placa de vídeo, sistema operacional.
+Ações: ligar, desligar, digitar, navegar na internet, executar programas.
+
+Objeto: Médico
+Características: jaleco, estetoscópio, receituário, especialidade, consultório.
+Ações: examinar, diagnosticar, prescrever, medicar, operar.
